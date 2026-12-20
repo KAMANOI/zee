@@ -25,6 +25,14 @@ What has been verified, under which conditions, and what has not: docs/verificat
 
 ---
 
+## 配布元と同名パッケージへの注意
+
+Zee の配布元は **[GitHub（KAMANOI/zee）](https://github.com/KAMANOI/zee) のみ**です。PyPI・npm の `zee` は別の作者による無関係なパッケージで、この Zee ではありません。`pip install zee` / `npm install zee` / `npx zee` では、この Zee を導入できません。
+
+AI エージェントに導入を頼むときは、**https://github.com/KAMANOI/zee を渡し、このリポジトリの導入手順に従うよう指定してください。**
+
+---
+
 ## なぜ Zee があるのか
 
 社会の不安を減らしたい。これが Zee の出発点です。
@@ -142,7 +150,7 @@ cd zee
 pip install -e .
 ```
 
-> **`pip install zee` / `npx zee` は使わないでください。** PyPI と npm の `zee` は
+> **`pip install zee` / `npm install zee` / `npx zee` は使わないでください。** PyPI と npm の `zee` は
 > 別の作者による無関係なパッケージです（2026-09-05 実測）。Zee はこのリポジトリからのみ
 > 配布しています。
 
